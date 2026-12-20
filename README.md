@@ -1,16 +1,21 @@
-## Hi there 👋
+# Greetings, I'm Kogtik745
 
-<!--
-**Kogtik745/Kogtik745** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · conversational English
 
-Here are some ideas to get you started:
+> Sup! Building CLI tools · Web developer · Go & Docker · calligraphy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Ruby` · `Bash` · `Perl` · `JavaScript` · `C & Linux` · `Haskell`
+
+### Currently
+
+- 🧪 Exploring APIs
+- 🔨 Building a weekend experiment
+
+### Languages
+
+- Native Thai, learning Polish
+
+### A few things about me
+
+- ⚡ Enjoys gaming
+- 🌱 Learning Slovak and Russian
